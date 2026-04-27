@@ -7,7 +7,7 @@
 
 <h2 align="center">Current Activity</h2>
 
-- 🔭 I’m currently contributing to: [Arize](https://github.com/Arize-ai)(Phoenix, Evaluations, Openinference), [A2A](https://github.com/google/A2A)
+- 🔭 I’m currently building: [noemica](https://noemica.io) and open sourcing artefacts at [noemica-io](https://github.com/noemica-io/).
 - 🌱 I’m currently learning [Multiagent Systems: Algorithmic, Game-Theoretic, and Logical Foundations](https://www.masfoundations.org/mas.pdf).
 - 👯 I’m looking to collaborate on generative AI standardization.
 - 💬 Ask me about generative AI integration.
