@@ -3,7 +3,7 @@
 </p>
 <h2 align="center">About Me</h2>
 
-<p><em>I am fully immersed generative AI. I am also looking for a job 💼</em></p>
+<p><em>Fishing for neuro</em></p>
 
 <h2 align="center">Current Activity</h2>
 
